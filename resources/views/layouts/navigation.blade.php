@@ -15,7 +15,9 @@
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('paket-rentals.index')" :active="request()->routeIs('paket-rentals.*')">Paket Rental</x-nav-link>
                 </div>
+                
             </div>
 
             <!-- Settings Dropdown -->
