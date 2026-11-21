@@ -9,13 +9,17 @@
                         <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
                     </a>
                 </div>
-
-                <!-- Navigation Links -->
+                <!-- Navigation Links (Tampilan Desktop) -->
                 <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
                     <x-nav-link :href="route('paket-rentals.index')" :active="request()->routeIs('paket-rentals.*')">Paket Rental</x-nav-link>
+
+                    {{-- Tambahkan Menu Driver di sini --}}
+                    <x-nav-link :href="route('drivers.index')" :active="request()->routeIs('drivers.*')">
+                        {{ __('Driver') }}
+                    </x-nav-link>
                 </div>
                 
             </div>
