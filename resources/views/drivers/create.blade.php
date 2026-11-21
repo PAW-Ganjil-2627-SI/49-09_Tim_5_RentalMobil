@@ -49,7 +49,7 @@
                         <x-input-label for="status_aktif" :value="__('Status Keaktifan')" />
                         <select id="status_aktif" name="status_aktif" class="mt-1 block w-full border-gray-300 focus:border-indigo-500 focus:ring-indigo-500 rounded-md shadow-sm" required>
                             <option value="Aktif" {{ old('status_aktif') == 'Aktif' ? 'selected' : '' }}>Aktif</option>
-                            <option value="Nonaktif" {{ old('status_aktif') == 'Nonaktif' ? 'selected' : '' }}>Nonaktif</option>
+                            <option value="Tidak Aktif" {{ old('status_aktif') == 'Tidak Aktif' ? 'selected' : '' }}>Tidak Aktif</option>
                         </select>
                         <x-input-error :messages="$errors->get('status_aktif')" class="mt-2" />
                     </div>
