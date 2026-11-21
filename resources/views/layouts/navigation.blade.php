@@ -10,8 +10,6 @@
                     </a>
                 </div>
 
-                <!-- Navigation Links -->
-                {{-- yg dirubah --}}
                 <!-- Navigation Links (Tampilan Desktop) -->
                 <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
@@ -20,17 +18,20 @@
 
                     <x-nav-link :href="route('garages.index')" :active="request()->routeIs('garages.*')">
                         {{ __('Garage') }}
-                    <!-- TAMBAHKAN INI -->
+                    </x-nav-link>
+
                     <x-nav-link :href="route('armada.index')" :active="request()->routeIs('armada.*')">
                         {{ __('Armada') }}
-                    <x-nav-link :href="route('paket-rentals.index')" :active="request()->routeIs('paket-rentals.*')">Paket Rental</x-nav-link>
+                    </x-nav-link>
 
-                    {{-- Tambahkan Menu Driver di sini --}}
+                    <x-nav-link :href="route('paket-rentals.index')" :active="request()->routeIs('paket-rentals.*')">
+                        {{ __('Paket Rental') }}
+                    </x-nav-link>
+
                     <x-nav-link :href="route('drivers.index')" :active="request()->routeIs('drivers.*')">
                         {{ __('Driver') }}
                     </x-nav-link>
                 </div>
-                
             </div>
 
             <!-- Settings Dropdown -->
@@ -86,9 +87,20 @@
                 {{ __('Dashboard') }}
             </x-responsive-nav-link>
 
-            <!-- TAMBAHKAN INI -->
+            <x-responsive-nav-link :href="route('garages.index')" :active="request()->routeIs('garages.*')">
+                {{ __('Garage') }}
+            </x-responsive-nav-link>
+
             <x-responsive-nav-link :href="route('armada.index')" :active="request()->routeIs('armada.*')">
                 {{ __('Armada') }}
+            </x-responsive-nav-link>
+
+            <x-responsive-nav-link :href="route('paket-rentals.index')" :active="request()->routeIs('paket-rentals.*')">
+                {{ __('Paket Rental') }}
+            </x-responsive-nav-link>
+
+            <x-responsive-nav-link :href="route('drivers.index')" :active="request()->routeIs('drivers.*')">
+                {{ __('Driver') }}
             </x-responsive-nav-link>
         </div>
 
