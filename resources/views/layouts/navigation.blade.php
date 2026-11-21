@@ -18,6 +18,8 @@
                         {{ __('Dashboard') }}
                     </x-nav-link>
 
+                    <x-nav-link :href="route('garages.index')" :active="request()->routeIs('garages.*')">
+                        {{ __('Garage') }}
                     <!-- TAMBAHKAN INI -->
                     <x-nav-link :href="route('armada.index')" :active="request()->routeIs('armada.*')">
                         {{ __('Armada') }}

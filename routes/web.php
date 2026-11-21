@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\GarageController;
 use App\Http\Controllers\CarController;
 use App\Http\Controllers\DriverController;
 use App\Http\Controllers\ProfileController;
@@ -20,6 +21,7 @@ Route::middleware(['auth'])->group(function () {
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 
+    Route::resource('garages', GarageController::class);
     // Route CRUD Armada menggunakan CarController
     Route::resource('armada', CarController::class);
     Route::resource('paket-rentals', PaketRentalController::class);
